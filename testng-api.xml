@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParaBank API suite" verbose="1">
+    <test name="API tests (REST Assured)">
+        <classes>
+            <class name="com.amineadmane.parabank.apitests.ParaBankApiTest"/>
+        </classes>
+    </test>
+</suite>

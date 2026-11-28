@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParaBank test suite" verbose="1">
+    <!-- API tests first: fast feedback, and a clear root cause if the back-end is down. -->
+    <test name="API tests (REST Assured)">
+        <classes>
+            <class name="com.amineadmane.parabank.apitests.ParaBankApiTest"/>
+        </classes>
+    </test>
+    <test name="UI tests (Selenium + Cucumber)">
+        <classes>
+            <class name="com.amineadmane.parabank.runners.CucumberTestRunner"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,8 @@
+# Starts a private ParaBank on http://localhost:8080/parabank
+#   docker compose up -d
+#   mvn test -Dbase.url=http://localhost:8080/parabank
+services:
+  parabank:
+    image: parasoft/parabank:latest
+    ports:
+      - "8080:8080"
