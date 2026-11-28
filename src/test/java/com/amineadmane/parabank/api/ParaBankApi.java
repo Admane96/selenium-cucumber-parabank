@@ -46,7 +46,7 @@ public class ParaBankApi {
      * like the "Initialize" button of its admin page. This is only done on a local environment
      * (localhost) so the shared public demo is never reset.
      */
-    private static synchronized void initializeLocalDatabaseOnce() {
+    public static synchronized void initializeLocalDatabaseOnce() {
         if (localDatabaseInitialized || !Config.baseUrl().contains("localhost")) {
             return;
         }
