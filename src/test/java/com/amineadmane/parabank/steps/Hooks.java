@@ -1,9 +1,11 @@
 package com.amineadmane.parabank.steps;
 
+import com.amineadmane.parabank.api.ParaBankApi;
 import com.amineadmane.parabank.context.TestContext;
 import com.amineadmane.parabank.driver.DriverFactory;
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
+import io.cucumber.java.BeforeAll;
 import io.cucumber.java.Scenario;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
@@ -14,6 +16,15 @@ public class Hooks {
 
     public Hooks(TestContext context) {
         this.context = context;
+    }
+
+    /**
+     * Runs once, before any scenario: a ParaBank freshly started in Docker must have its
+     * database initialised BEFORE scenarios run in parallel (only on localhost).
+     */
+    @BeforeAll
+    public static void prepareEnvironment() {
+        ParaBankApi.initializeLocalDatabaseOnce();
     }
 
     /** A browser is started only for UI scenarios: API-only steps stay fast. */
