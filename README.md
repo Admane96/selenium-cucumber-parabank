@@ -6,7 +6,7 @@ BDD test automation of **ParaBank**, a realistic online banking application, wit
 **Java 21, Selenium 4, Cucumber 7, TestNG and REST Assured**.
 
 > Portfolio project by **Amine Admane** – QA / Test Automation.
-> Live test report (Allure): [amineadmane.fr/parabank-selenium-cucumber](http://amineadmane.fr/parabank-selenium-cucumber/)
+> Live test report (Allure): [amineadmane.fr/parabank-selenium-cucumber](https://amineadmane.fr/selenium-cucumber-parabank/)
 
 ---
 
